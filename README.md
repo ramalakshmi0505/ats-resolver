@@ -1,4 +1,4 @@
-# ats-resolver
+# Ats-resolver for Job Feed Builder Project
 
 A small script that figures out which Applicant Tracking System (ATS) a company
 uses and returns the exact public API endpoint to pull its open roles from.

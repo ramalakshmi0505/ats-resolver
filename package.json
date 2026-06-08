@@ -1,0 +1,10 @@
+{
+  "name": "ats-resolver",
+  "version": "1.0.0",
+  "description": "Detect which ATS a company uses and get its public job-feed endpoint.",
+  "type": "module",
+  "bin": { "ats-resolver": "resolve-ats.mjs" },
+  "scripts": { "start": "node resolve-ats.mjs" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
